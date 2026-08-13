@@ -1,0 +1,9 @@
+.photos{grid-template-columns:1.35fr 1fr;gap:20px;align-items:stretch;margin-bottom:34px}
+.photos figure{height:auto;margin:0;background:#fff!important;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 12px 35px #123d2a18;display:flex;flex-direction:column}
+.photos img{width:100%;height:360px;display:block;object-fit:cover}
+.photos figcaption{padding:15px 18px;color:var(--forest);font-size:13px;font-weight:850;text-align:center}
+.visual{background:#dfeadc}
+.visual:after{display:none}
+.visual>img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 62%}
+.review strong{font-size:38px;color:var(--green)}
+@media(max-width:650px){.photos{grid-template-columns:1fr}.photos figure{height:auto}.photos img{height:auto;max-height:440px;object-fit:contain;background:#eaf1e7}.visual>img{object-position:center 66%}}
